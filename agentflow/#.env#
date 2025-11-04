@@ -1,0 +1,16 @@
+######################################################################
+#  WARNING
+#  ------------------------------------------------------------------
+#  This is a template for a `.env` file.  
+#  • **Do NOT commit or push a populated version of this file (with real
+#    secrets) to any public repository or shared location.**  
+#  • Replace the placeholder values (`<your-...>` or `<...>`) with your
+#    actual credentials in a private copy only.  
+######################################################################
+
+# The content of the .env file
+zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+# Used for LLM-powered modules and tools
+OPENAI_API_KEY=<your-api-ktps://<your-resource-name>.openai.azure.com/  # Azure OpenAI Endpoint
+AZURE_OPENAI_API_VERSION=<your-api-version-here>                      # Azure OpenAI API Version
+AZURE_OPENAI_DEPLOYMENT=<yourzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz-deployment-name-here>                  # Azure OpenAI Deployment Name
